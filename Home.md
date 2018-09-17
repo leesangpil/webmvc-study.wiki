@@ -1,1 +1,1 @@
-Welcome to the webmvc-study wiki!
+공부하면서 정리할만한 내용들을 여기에 적어두자.
