@@ -47,3 +47,14 @@ public ... CrudMember(...) {
 
 
 ### `단, 위에서 말한 모든것은 하나의 transaction안의 설명이다.`
+
+## 추가 (callback)
+<pre><code>
+@PrePersist : before EntityManager.persist()
+@PostPersist : after EntityManager.persist()
+@PreUpdate : before database update
+@PostUpdate : after database update
+@PreRemove : before EntityManager.remove()
+@PostRemove : after EntityManager.remove()
+@PostLoad : ..
+</code></pre>
